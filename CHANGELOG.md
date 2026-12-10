@@ -1,4 +1,11 @@
-# Halo Loom guide updates
+# HaloLoom-Next guide updates
+
+## 2026-12-10 · HaloLoom-Next 1.0.0
+
+- 商品改為從頭重做的 HaloLoom-Next：全站內容依新工具重寫（3 種光環、使用方法、工具畫面、VRChat 選單與規格、使用前請看、常見問題、素材出處）。
+- 「重要」區塊改成給舊版 Halo Loom 使用者的說明（舊版停止配布、舊 Halo 不能沿用）。
+- 圖片與影片換成 v1.0.0（`assets/v100/`）；移除 0.6.0 的圖片、影片與選單圖示。
+- 以下為舊版 Halo Loom 的更新紀錄。
 
 ## 2026-10-21 · 0.6.0 改版
 
